@@ -10,7 +10,7 @@ const LONG_VIDEOS = [
 
 const SHORT_VIDEOS = [
   { id: "hfa2JVUpsXs", title: "Justin Waller — Discipline", year: "2026", client: "Justin Waller" },
-  { id: "oeqn1xok2E0", title: "Mediaki — Trial", year: "2026", client: "Mediaki" },
+  { id: "cA7jTOa6BzE", title: "Intro Money Sources", year: "2026", client: "Money Sources" },
   { id: "gsrJZpWoM7w", title: "Devin Jatho — Trial Short", year: "2026", client: "Devin Jatho" },
   { id: "p0z5HoLY9WA", title: "Mr Beast — Trial Short Edit", year: "2026", client: "MrBeast style" }
 ];
